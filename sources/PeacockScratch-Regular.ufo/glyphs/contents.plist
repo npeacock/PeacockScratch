@@ -4,14 +4,22 @@
   <dict>
     <key>A</key>
     <string>A_.glif</string>
+    <key>AE</key>
+    <string>A_E_.glif</string>
     <key>B</key>
     <string>B_.glif</string>
     <key>C</key>
     <string>C_.glif</string>
     <key>D</key>
     <string>D_.glif</string>
+    <key>Dcroat</key>
+    <string>D_croat.glif</string>
     <key>E</key>
     <string>E_.glif</string>
+    <key>Eng</key>
+    <string>E_ng.glif</string>
+    <key>Eth</key>
+    <string>E_th.glif</string>
     <key>Euro</key>
     <string>E_uro.glif</string>
     <key>F</key>
@@ -20,20 +28,354 @@
     <string>G_.glif</string>
     <key>H</key>
     <string>H_.glif</string>
+    <key>Hbar</key>
+    <string>H_bar.glif</string>
     <key>I</key>
     <string>I_.glif</string>
+    <key>IJ</key>
+    <string>I_J_.glif</string>
     <key>J</key>
     <string>J_.glif</string>
     <key>K</key>
     <string>K_.glif</string>
     <key>L</key>
     <string>L_.glif</string>
+    <key>LATINCAPITALLETTERAWITHACUTE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_A_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINCAPITALLETTERAWITHBREVE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_A_W_I_T_H_B_R_E_V_E_.glif</string>
+    <key>LATINCAPITALLETTERAWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_A_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINCAPITALLETTERAWITHDIAERESIS</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_A_W_I_T_H_D_I_A_E_R_E_S_I_S_.glif</string>
+    <key>LATINCAPITALLETTERAWITHGRAVE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_A_W_I_T_H_G_R_A_V_E_.glif</string>
+    <key>LATINCAPITALLETTERAWITHMACRON</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_A_W_I_T_H_M_A_C_R_O_N_.glif</string>
+    <key>LATINCAPITALLETTERAWITHOGONEK</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_A_W_I_T_H_O_G_O_N_E_K_.glif</string>
+    <key>LATINCAPITALLETTERAWITHRINGABOVE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_A_W_I_T_H_R_I_N_G_A_B_O_V_E_.glif</string>
+    <key>LATINCAPITALLETTERAWITHTILDE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_A_W_I_T_H_T_I_L_D_E_.glif</string>
+    <key>LATINCAPITALLETTERCWITHACUTE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_C_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINCAPITALLETTERCWITHCARON</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_C_W_I_T_H_C_A_R_O_N_.glif</string>
+    <key>LATINCAPITALLETTERCWITHCEDILLA</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_C_W_I_T_H_C_E_D_I_L_L_A_.glif</string>
+    <key>LATINCAPITALLETTERCWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_C_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINCAPITALLETTERCWITHDOTABOVE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_C_W_I_T_H_D_O_T_A_B_O_V_E_.glif</string>
+    <key>LATINCAPITALLETTERDWITHCARON</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_D_W_I_T_H_C_A_R_O_N_.glif</string>
+    <key>LATINCAPITALLETTEREWITHACUTE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_E_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINCAPITALLETTEREWITHBREVE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_E_W_I_T_H_B_R_E_V_E_.glif</string>
+    <key>LATINCAPITALLETTEREWITHCARON</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_E_W_I_T_H_C_A_R_O_N_.glif</string>
+    <key>LATINCAPITALLETTEREWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_E_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINCAPITALLETTEREWITHDIAERESIS</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_E_W_I_T_H_D_I_A_E_R_E_S_I_S_.glif</string>
+    <key>LATINCAPITALLETTEREWITHDOTABOVE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_E_W_I_T_H_D_O_T_A_B_O_V_E_.glif</string>
+    <key>LATINCAPITALLETTEREWITHGRAVE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_E_W_I_T_H_G_R_A_V_E_.glif</string>
+    <key>LATINCAPITALLETTEREWITHMACRON</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_E_W_I_T_H_M_A_C_R_O_N_.glif</string>
+    <key>LATINCAPITALLETTEREWITHOGONEK</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_E_W_I_T_H_O_G_O_N_E_K_.glif</string>
+    <key>LATINCAPITALLETTERGWITHBREVE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_G_W_I_T_H_B_R_E_V_E_.glif</string>
+    <key>LATINCAPITALLETTERGWITHCEDILLA</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_G_W_I_T_H_C_E_D_I_L_L_A_.glif</string>
+    <key>LATINCAPITALLETTERGWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_G_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINCAPITALLETTERGWITHDOTABOVE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_G_W_I_T_H_D_O_T_A_B_O_V_E_.glif</string>
+    <key>LATINCAPITALLETTERHWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_H_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINCAPITALLETTERIWITHACUTE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_I_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINCAPITALLETTERIWITHBREVE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_I_W_I_T_H_B_R_E_V_E_.glif</string>
+    <key>LATINCAPITALLETTERIWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_I_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINCAPITALLETTERIWITHDIAERESIS</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_I_W_I_T_H_D_I_A_E_R_E_S_I_S_.glif</string>
+    <key>LATINCAPITALLETTERIWITHDOTABOVE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_I_W_I_T_H_D_O_T_A_B_O_V_E_.glif</string>
+    <key>LATINCAPITALLETTERIWITHGRAVE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_I_W_I_T_H_G_R_A_V_E_.glif</string>
+    <key>LATINCAPITALLETTERIWITHMACRON</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_I_W_I_T_H_M_A_C_R_O_N_.glif</string>
+    <key>LATINCAPITALLETTERIWITHOGONEK</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_I_W_I_T_H_O_G_O_N_E_K_.glif</string>
+    <key>LATINCAPITALLETTERIWITHTILDE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_I_W_I_T_H_T_I_L_D_E_.glif</string>
+    <key>LATINCAPITALLETTERJWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_J_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINCAPITALLETTERKWITHCEDILLA</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_K_W_I_T_H_C_E_D_I_L_L_A_.glif</string>
+    <key>LATINCAPITALLETTERLWITHACUTE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_L_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINCAPITALLETTERLWITHCARON</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_L_W_I_T_H_C_A_R_O_N_.glif</string>
+    <key>LATINCAPITALLETTERLWITHCEDILLA</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_L_W_I_T_H_C_E_D_I_L_L_A_.glif</string>
+    <key>LATINCAPITALLETTERNWITHACUTE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_N_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINCAPITALLETTERNWITHCARON</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_N_W_I_T_H_C_A_R_O_N_.glif</string>
+    <key>LATINCAPITALLETTERNWITHCEDILLA</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_N_W_I_T_H_C_E_D_I_L_L_A_.glif</string>
+    <key>LATINCAPITALLETTERNWITHTILDE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_N_W_I_T_H_T_I_L_D_E_.glif</string>
+    <key>LATINCAPITALLETTEROWITHACUTE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_O_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINCAPITALLETTEROWITHBREVE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_O_W_I_T_H_B_R_E_V_E_.glif</string>
+    <key>LATINCAPITALLETTEROWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_O_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINCAPITALLETTEROWITHDIAERESIS</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_O_W_I_T_H_D_I_A_E_R_E_S_I_S_.glif</string>
+    <key>LATINCAPITALLETTEROWITHDOUBLEACUTE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_O_W_I_T_H_D_O_U_B_L_E_A_C_U_T_E_.glif</string>
+    <key>LATINCAPITALLETTEROWITHGRAVE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_O_W_I_T_H_G_R_A_V_E_.glif</string>
+    <key>LATINCAPITALLETTEROWITHMACRON</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_O_W_I_T_H_M_A_C_R_O_N_.glif</string>
+    <key>LATINCAPITALLETTEROWITHTILDE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_O_W_I_T_H_T_I_L_D_E_.glif</string>
+    <key>LATINCAPITALLETTERRWITHACUTE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_R_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINCAPITALLETTERRWITHCARON</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_R_W_I_T_H_C_A_R_O_N_.glif</string>
+    <key>LATINCAPITALLETTERRWITHCEDILLA</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_R_W_I_T_H_C_E_D_I_L_L_A_.glif</string>
+    <key>LATINCAPITALLETTERSWITHACUTE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_S_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINCAPITALLETTERSWITHCARON</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_S_W_I_T_H_C_A_R_O_N_.glif</string>
+    <key>LATINCAPITALLETTERSWITHCEDILLA</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_S_W_I_T_H_C_E_D_I_L_L_A_.glif</string>
+    <key>LATINCAPITALLETTERSWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_S_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINCAPITALLETTERTWITHCARON</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_T_W_I_T_H_C_A_R_O_N_.glif</string>
+    <key>LATINCAPITALLETTERTWITHCEDILLA</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_T_W_I_T_H_C_E_D_I_L_L_A_.glif</string>
+    <key>LATINCAPITALLETTERUWITHACUTE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_U_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINCAPITALLETTERUWITHBREVE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_U_W_I_T_H_B_R_E_V_E_.glif</string>
+    <key>LATINCAPITALLETTERUWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_U_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINCAPITALLETTERUWITHDIAERESIS</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_U_W_I_T_H_D_I_A_E_R_E_S_I_S_.glif</string>
+    <key>LATINCAPITALLETTERUWITHDOUBLEACUTE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_U_W_I_T_H_D_O_U_B_L_E_A_C_U_T_E_.glif</string>
+    <key>LATINCAPITALLETTERUWITHGRAVE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_U_W_I_T_H_G_R_A_V_E_.glif</string>
+    <key>LATINCAPITALLETTERUWITHMACRON</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_U_W_I_T_H_M_A_C_R_O_N_.glif</string>
+    <key>LATINCAPITALLETTERUWITHOGONEK</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_U_W_I_T_H_O_G_O_N_E_K_.glif</string>
+    <key>LATINCAPITALLETTERUWITHRINGABOVE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_U_W_I_T_H_R_I_N_G_A_B_O_V_E_.glif</string>
+    <key>LATINCAPITALLETTERUWITHTILDE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_U_W_I_T_H_T_I_L_D_E_.glif</string>
+    <key>LATINCAPITALLETTERWWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_W_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINCAPITALLETTERYWITHACUTE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_Y_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINCAPITALLETTERYWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_Y_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINCAPITALLETTERYWITHDIAERESIS</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_Y_W_I_T_H_D_I_A_E_R_E_S_I_S_.glif</string>
+    <key>LATINCAPITALLETTERZWITHACUTE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_Z_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINCAPITALLETTERZWITHCARON</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_Z_W_I_T_H_C_A_R_O_N_.glif</string>
+    <key>LATINCAPITALLETTERZWITHDOTABOVE</key>
+    <string>L_A_T_I_N_C_A_P_I_T_A_L_L_E_T_T_E_R_Z_W_I_T_H_D_O_T_A_B_O_V_E_.glif</string>
+    <key>LATINSMALLLETTERAWITHACUTE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_A_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINSMALLLETTERAWITHBREVE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_A_W_I_T_H_B_R_E_V_E_.glif</string>
+    <key>LATINSMALLLETTERAWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_A_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINSMALLLETTERAWITHDIAERESIS</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_A_W_I_T_H_D_I_A_E_R_E_S_I_S_.glif</string>
+    <key>LATINSMALLLETTERAWITHGRAVE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_A_W_I_T_H_G_R_A_V_E_.glif</string>
+    <key>LATINSMALLLETTERAWITHMACRON</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_A_W_I_T_H_M_A_C_R_O_N_.glif</string>
+    <key>LATINSMALLLETTERAWITHOGONEK</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_A_W_I_T_H_O_G_O_N_E_K_.glif</string>
+    <key>LATINSMALLLETTERAWITHRINGABOVE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_A_W_I_T_H_R_I_N_G_A_B_O_V_E_.glif</string>
+    <key>LATINSMALLLETTERAWITHTILDE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_A_W_I_T_H_T_I_L_D_E_.glif</string>
+    <key>LATINSMALLLETTERCWITHACUTE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_C_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINSMALLLETTERCWITHCARON</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_C_W_I_T_H_C_A_R_O_N_.glif</string>
+    <key>LATINSMALLLETTERCWITHCEDILLA</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_C_W_I_T_H_C_E_D_I_L_L_A_.glif</string>
+    <key>LATINSMALLLETTERCWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_C_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINSMALLLETTERCWITHDOTABOVE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_C_W_I_T_H_D_O_T_A_B_O_V_E_.glif</string>
+    <key>LATINSMALLLETTERDWITHCARON</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_D_W_I_T_H_C_A_R_O_N_.glif</string>
+    <key>LATINSMALLLETTEREWITHACUTE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_E_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINSMALLLETTEREWITHBREVE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_E_W_I_T_H_B_R_E_V_E_.glif</string>
+    <key>LATINSMALLLETTEREWITHCARON</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_E_W_I_T_H_C_A_R_O_N_.glif</string>
+    <key>LATINSMALLLETTEREWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_E_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINSMALLLETTEREWITHDIAERESIS</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_E_W_I_T_H_D_I_A_E_R_E_S_I_S_.glif</string>
+    <key>LATINSMALLLETTEREWITHDOTABOVE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_E_W_I_T_H_D_O_T_A_B_O_V_E_.glif</string>
+    <key>LATINSMALLLETTEREWITHGRAVE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_E_W_I_T_H_G_R_A_V_E_.glif</string>
+    <key>LATINSMALLLETTEREWITHMACRON</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_E_W_I_T_H_M_A_C_R_O_N_.glif</string>
+    <key>LATINSMALLLETTEREWITHOGONEK</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_E_W_I_T_H_O_G_O_N_E_K_.glif</string>
+    <key>LATINSMALLLETTERGWITHBREVE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_G_W_I_T_H_B_R_E_V_E_.glif</string>
+    <key>LATINSMALLLETTERGWITHCEDILLA</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_G_W_I_T_H_C_E_D_I_L_L_A_.glif</string>
+    <key>LATINSMALLLETTERGWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_G_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINSMALLLETTERGWITHDOTABOVE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_G_W_I_T_H_D_O_T_A_B_O_V_E_.glif</string>
+    <key>LATINSMALLLETTERHWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_H_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINSMALLLETTERIWITHACUTE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_I_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINSMALLLETTERIWITHBREVE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_I_W_I_T_H_B_R_E_V_E_.glif</string>
+    <key>LATINSMALLLETTERIWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_I_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINSMALLLETTERIWITHDIAERESIS</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_I_W_I_T_H_D_I_A_E_R_E_S_I_S_.glif</string>
+    <key>LATINSMALLLETTERIWITHGRAVE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_I_W_I_T_H_G_R_A_V_E_.glif</string>
+    <key>LATINSMALLLETTERIWITHMACRON</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_I_W_I_T_H_M_A_C_R_O_N_.glif</string>
+    <key>LATINSMALLLETTERIWITHOGONEK</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_I_W_I_T_H_O_G_O_N_E_K_.glif</string>
+    <key>LATINSMALLLETTERIWITHTILDE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_I_W_I_T_H_T_I_L_D_E_.glif</string>
+    <key>LATINSMALLLETTERJWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_J_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINSMALLLETTERKWITHCEDILLA</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_K_W_I_T_H_C_E_D_I_L_L_A_.glif</string>
+    <key>LATINSMALLLETTERLWITHACUTE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_L_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINSMALLLETTERLWITHCARON</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_L_W_I_T_H_C_A_R_O_N_.glif</string>
+    <key>LATINSMALLLETTERLWITHCEDILLA</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_L_W_I_T_H_C_E_D_I_L_L_A_.glif</string>
+    <key>LATINSMALLLETTERNWITHACUTE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_N_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINSMALLLETTERNWITHCARON</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_N_W_I_T_H_C_A_R_O_N_.glif</string>
+    <key>LATINSMALLLETTERNWITHCEDILLA</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_N_W_I_T_H_C_E_D_I_L_L_A_.glif</string>
+    <key>LATINSMALLLETTERNWITHTILDE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_N_W_I_T_H_T_I_L_D_E_.glif</string>
+    <key>LATINSMALLLETTEROWITHACUTE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_O_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINSMALLLETTEROWITHBREVE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_O_W_I_T_H_B_R_E_V_E_.glif</string>
+    <key>LATINSMALLLETTEROWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_O_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINSMALLLETTEROWITHDIAERESIS</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_O_W_I_T_H_D_I_A_E_R_E_S_I_S_.glif</string>
+    <key>LATINSMALLLETTEROWITHDOUBLEACUTE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_O_W_I_T_H_D_O_U_B_L_E_A_C_U_T_E_.glif</string>
+    <key>LATINSMALLLETTEROWITHGRAVE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_O_W_I_T_H_G_R_A_V_E_.glif</string>
+    <key>LATINSMALLLETTEROWITHMACRON</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_O_W_I_T_H_M_A_C_R_O_N_.glif</string>
+    <key>LATINSMALLLETTEROWITHTILDE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_O_W_I_T_H_T_I_L_D_E_.glif</string>
+    <key>LATINSMALLLETTERRWITHACUTE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_R_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINSMALLLETTERRWITHCARON</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_R_W_I_T_H_C_A_R_O_N_.glif</string>
+    <key>LATINSMALLLETTERRWITHCEDILLA</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_R_W_I_T_H_C_E_D_I_L_L_A_.glif</string>
+    <key>LATINSMALLLETTERSWITHACUTE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_S_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINSMALLLETTERSWITHCARON</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_S_W_I_T_H_C_A_R_O_N_.glif</string>
+    <key>LATINSMALLLETTERSWITHCEDILLA</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_S_W_I_T_H_C_E_D_I_L_L_A_.glif</string>
+    <key>LATINSMALLLETTERSWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_S_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINSMALLLETTERTWITHCARON</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_T_W_I_T_H_C_A_R_O_N_.glif</string>
+    <key>LATINSMALLLETTERTWITHCEDILLA</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_T_W_I_T_H_C_E_D_I_L_L_A_.glif</string>
+    <key>LATINSMALLLETTERUWITHACUTE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_U_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINSMALLLETTERUWITHBREVE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_U_W_I_T_H_B_R_E_V_E_.glif</string>
+    <key>LATINSMALLLETTERUWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_U_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINSMALLLETTERUWITHDIAERESIS</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_U_W_I_T_H_D_I_A_E_R_E_S_I_S_.glif</string>
+    <key>LATINSMALLLETTERUWITHDOUBLEACUTE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_U_W_I_T_H_D_O_U_B_L_E_A_C_U_T_E_.glif</string>
+    <key>LATINSMALLLETTERUWITHGRAVE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_U_W_I_T_H_G_R_A_V_E_.glif</string>
+    <key>LATINSMALLLETTERUWITHMACRON</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_U_W_I_T_H_M_A_C_R_O_N_.glif</string>
+    <key>LATINSMALLLETTERUWITHOGONEK</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_U_W_I_T_H_O_G_O_N_E_K_.glif</string>
+    <key>LATINSMALLLETTERUWITHRINGABOVE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_U_W_I_T_H_R_I_N_G_A_B_O_V_E_.glif</string>
+    <key>LATINSMALLLETTERUWITHTILDE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_U_W_I_T_H_T_I_L_D_E_.glif</string>
+    <key>LATINSMALLLETTERWWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_W_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINSMALLLETTERYWITHACUTE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_Y_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINSMALLLETTERYWITHCIRCUMFLEX</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_Y_W_I_T_H_C_I_R_C_U_M_F_L_E_X_.glif</string>
+    <key>LATINSMALLLETTERYWITHDIAERESIS</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_Y_W_I_T_H_D_I_A_E_R_E_S_I_S_.glif</string>
+    <key>LATINSMALLLETTERZWITHACUTE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_Z_W_I_T_H_A_C_U_T_E_.glif</string>
+    <key>LATINSMALLLETTERZWITHCARON</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_Z_W_I_T_H_C_A_R_O_N_.glif</string>
+    <key>LATINSMALLLETTERZWITHDOTABOVE</key>
+    <string>L_A_T_I_N_S_M_A_L_L_L_E_T_T_E_R_Z_W_I_T_H_D_O_T_A_B_O_V_E_.glif</string>
+    <key>Ldot</key>
+    <string>L_dot.glif</string>
+    <key>Lslash</key>
+    <string>L_slash.glif</string>
     <key>M</key>
     <string>M_.glif</string>
     <key>N</key>
     <string>N_.glif</string>
     <key>O</key>
     <string>O_.glif</string>
+    <key>OE</key>
+    <string>O_E_.glif</string>
+    <key>Oslash</key>
+    <string>O_slash.glif</string>
     <key>P</key>
     <string>P_.glif</string>
     <key>Q</key>
@@ -44,6 +386,10 @@
     <string>S_.glif</string>
     <key>T</key>
     <string>T_.glif</string>
+    <key>Tbar</key>
+    <string>T_bar.glif</string>
+    <key>Thorn</key>
+    <string>T_horn.glif</string>
     <key>U</key>
     <string>U_.glif</string>
     <key>V</key>
@@ -58,6 +404,8 @@
     <string>Z_.glif</string>
     <key>a</key>
     <string>a.glif</string>
+    <key>ae</key>
+    <string>ae.glif</string>
     <key>ampersand</key>
     <string>ampersand.glif</string>
     <key>asciicircum</key>
@@ -94,10 +442,16 @@
     <string>copyright.glif</string>
     <key>d</key>
     <string>d.glif</string>
+    <key>dcroat</key>
+    <string>dcroat.glif</string>
     <key>degree</key>
     <string>degree.glif</string>
+    <key>divide</key>
+    <string>divide.glif</string>
     <key>dollar</key>
     <string>dollar.glif</string>
+    <key>dotlessi</key>
+    <string>dotlessi.glif</string>
     <key>e</key>
     <string>e.glif</string>
     <key>eight</key>
@@ -108,8 +462,12 @@
     <string>emdash.glif</string>
     <key>endash</key>
     <string>endash.glif</string>
+    <key>eng</key>
+    <string>eng.glif</string>
     <key>equal</key>
     <string>equal.glif</string>
+    <key>eth</key>
+    <string>eth.glif</string>
     <key>exclam</key>
     <string>exclam.glif</string>
     <key>f</key>
@@ -120,36 +478,58 @@
     <string>four.glif</string>
     <key>g</key>
     <string>g.glif</string>
+    <key>germandbls</key>
+    <string>germandbls.glif</string>
     <key>grave</key>
     <string>grave.glif</string>
     <key>greater</key>
     <string>greater.glif</string>
     <key>h</key>
     <string>h.glif</string>
+    <key>hbar</key>
+    <string>hbar.glif</string>
     <key>hyphen</key>
     <string>hyphen.glif</string>
     <key>i</key>
     <string>i.glif</string>
+    <key>ij</key>
+    <string>ij.glif</string>
     <key>j</key>
     <string>j.glif</string>
     <key>k</key>
     <string>k.glif</string>
+    <key>kra</key>
+    <string>kra.glif</string>
     <key>l</key>
     <string>l.glif</string>
+    <key>ldot</key>
+    <string>ldot.glif</string>
     <key>less</key>
     <string>less.glif</string>
+    <key>longs</key>
+    <string>longs.glif</string>
+    <key>lslash</key>
+    <string>lslash.glif</string>
     <key>m</key>
     <string>m.glif</string>
+    <key>multiply</key>
+    <string>multiply.glif</string>
     <key>n</key>
     <string>n.glif</string>
+    <key>napostrophe</key>
+    <string>napostrophe.glif</string>
     <key>nine</key>
     <string>nine.glif</string>
     <key>numbersign</key>
     <string>numbersign.glif</string>
     <key>o</key>
     <string>o.glif</string>
+    <key>oe</key>
+    <string>oe.glif</string>
     <key>one</key>
     <string>one.glif</string>
+    <key>oslash</key>
+    <string>oslash.glif</string>
     <key>p</key>
     <string>p.glif</string>
     <key>parenleft</key>
@@ -190,6 +570,10 @@
     <string>sterling.glif</string>
     <key>t</key>
     <string>t.glif</string>
+    <key>tbar</key>
+    <string>tbar.glif</string>
+    <key>thorn</key>
+    <string>thorn.glif</string>
     <key>three</key>
     <string>three.glif</string>
     <key>two</key>
