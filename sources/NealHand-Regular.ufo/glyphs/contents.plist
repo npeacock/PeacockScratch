@@ -102,6 +102,8 @@
     <string>g.glif</string>
     <key>grave</key>
     <string>grave.glif</string>
+    <key>greater</key>
+    <string>greater.glif</string>
     <key>h</key>
     <string>h.glif</string>
     <key>hyphen</key>
@@ -114,6 +116,8 @@
     <string>k.glif</string>
     <key>l</key>
     <string>l.glif</string>
+    <key>less</key>
+    <string>less.glif</string>
     <key>m</key>
     <string>m.glif</string>
     <key>n</key>
@@ -136,6 +140,8 @@
     <string>percent.glif</string>
     <key>period</key>
     <string>period.glif</string>
+    <key>plus</key>
+    <string>plus.glif</string>
     <key>q</key>
     <string>q.glif</string>
     <key>question</key>
