@@ -60,6 +60,8 @@
     <string>a.glif</string>
     <key>ampersand</key>
     <string>ampersand.glif</string>
+    <key>asciicircum</key>
+    <string>asciicircum.glif</string>
     <key>asciitilde</key>
     <string>asciitilde.glif</string>
     <key>asterisk</key>
@@ -68,10 +70,20 @@
     <string>at.glif</string>
     <key>b</key>
     <string>b.glif</string>
+    <key>backslash</key>
+    <string>backslash.glif</string>
+    <key>bar</key>
+    <string>bar.glif</string>
     <key>braceleft</key>
     <string>braceleft.glif</string>
     <key>braceright</key>
     <string>braceright.glif</string>
+    <key>bracketleft</key>
+    <string>bracketleft.glif</string>
+    <key>bracketright</key>
+    <string>bracketright.glif</string>
+    <key>bullet</key>
+    <string>bullet.glif</string>
     <key>c</key>
     <string>c.glif</string>
     <key>colon</key>
@@ -82,12 +94,20 @@
     <string>copyright.glif</string>
     <key>d</key>
     <string>d.glif</string>
+    <key>degree</key>
+    <string>degree.glif</string>
     <key>dollar</key>
     <string>dollar.glif</string>
     <key>e</key>
     <string>e.glif</string>
     <key>eight</key>
     <string>eight.glif</string>
+    <key>ellipsis</key>
+    <string>ellipsis.glif</string>
+    <key>emdash</key>
+    <string>emdash.glif</string>
+    <key>endash</key>
+    <string>endash.glif</string>
     <key>equal</key>
     <string>equal.glif</string>
     <key>exclam</key>
