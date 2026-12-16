@@ -5,4 +5,4 @@ lettering (December 2026). Version 1.0.
 
 Coverage: A-Z, a-z, 0-9, and ? ! { } ( ) ; : . , ' " - _ $ € £ ~ ` # © ® * % @ = / & + < > [ ] ^ ° \ | … • – —
 
-Personal/local use. Working name.
+Personal/local use.
