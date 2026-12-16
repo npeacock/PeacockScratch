@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildecomb" format="2">
+  <unicode hex="0303"/>
+  <outline>
+    <contour>
+      <point x="-97.39412981612475" y="143.8729557793497" type="line"/>
+      <point x="-23.599709730820543" y="205.0009070911858" type="line"/>
+      <point x="41.40029026917946" y="115.00090709118581" type="line"/>
+      <point x="87.60587018387525" y="153.8729557793497" type="line"/>
+      <point x="102.39412981612475" y="136.1270442206503" type="line"/>
+      <point x="28.599709730820543" y="74.99909290881419" type="line"/>
+      <point x="-36.40029026917946" y="164.9990929088142" type="line"/>
+      <point x="-82.60587018387525" y="126.1270442206503" type="line"/>
+    </contour>
+  </outline>
+</glyph>

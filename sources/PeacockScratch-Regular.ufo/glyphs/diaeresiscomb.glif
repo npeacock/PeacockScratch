@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="diaeresiscomb" format="2">
+  <unicode hex="0308"/>
+  <outline>
+    <contour>
+      <point x="-84.17455897976168" y="116.88994119730155" type="line"/>
+      <point x="-76.17455897976168" y="176.88994119730157" type="line"/>
+      <point x="-47.82544102023832" y="173.11005880269843" type="line"/>
+      <point x="-55.82544102023832" y="113.11005880269845" type="line"/>
+    </contour>
+    <contour>
+      <point x="47.82544102023832" y="116.88994119730155" type="line"/>
+      <point x="55.82544102023832" y="176.88994119730157" type="line"/>
+      <point x="84.17455897976168" y="173.11005880269843" type="line"/>
+      <point x="76.17455897976168" y="113.11005880269845" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ogonekcomb" format="2">
+  <unicode hex="0328"/>
+  <outline>
+    <contour>
+      <point x="65.81460200092246" y="-10.944524249654076" type="line"/>
+      <point x="105.71427240047501" y="-98.4523787334125" type="line"/>
+      <point x="39.08197681339898" y="-172.1358389248135" type="line"/>
+      <point x="20.91802318660102" y="-157.8641610751865" type="line"/>
+      <point x="64.28572759952499" y="-91.5476212665875" type="line"/>
+      <point x="44.18539799907754" y="-19.055475750345924" type="line"/>
+    </contour>
+  </outline>
+</glyph>

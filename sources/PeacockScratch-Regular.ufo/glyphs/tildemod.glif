@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildemod" format="2">
+  <advance width="420"/>
+  <unicode hex="02DC"/>
+  <outline>
+    <contour>
+      <point x="112.60587018387525" y="618.8729557793497" type="line"/>
+      <point x="186.40029026917946" y="680.0009070911858" type="line"/>
+      <point x="251.40029026917946" y="590.0009070911858" type="line"/>
+      <point x="297.60587018387525" y="628.8729557793497" type="line"/>
+      <point x="312.39412981612475" y="611.1270442206503" type="line"/>
+      <point x="238.59970973082054" y="549.9990929088142" type="line"/>
+      <point x="173.59970973082054" y="639.9990929088142" type="line"/>
+      <point x="127.39412981612475" y="601.1270442206503" type="line"/>
+    </contour>
+  </outline>
+</glyph>

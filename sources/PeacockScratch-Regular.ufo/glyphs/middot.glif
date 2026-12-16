@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="middot" format="2">
+  <advance width="410"/>
+  <unicode hex="00B7"/>
+  <outline>
+    <contour>
+      <point x="185.2109858839546" y="301.3444558287314" type="line"/>
+      <point x="190.2109858839546" y="356.3444558287314" type="line"/>
+      <point x="219.7890141160454" y="353.6555441712686" type="line"/>
+      <point x="214.7890141160454" y="298.6555441712686" type="line"/>
+    </contour>
+  </outline>
+</glyph>

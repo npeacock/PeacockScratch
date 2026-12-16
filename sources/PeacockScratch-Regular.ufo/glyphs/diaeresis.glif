@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="diaeresis" format="2">
+  <advance width="420"/>
+  <unicode hex="00A8"/>
+  <outline>
+    <contour>
+      <point x="125.82544102023832" y="591.8899411973016" type="line"/>
+      <point x="133.82544102023832" y="651.8899411973016" type="line"/>
+      <point x="162.17455897976168" y="648.1100588026984" type="line"/>
+      <point x="154.17455897976168" y="588.1100588026984" type="line"/>
+    </contour>
+    <contour>
+      <point x="257.8254410202383" y="591.8899411973016" type="line"/>
+      <point x="265.8254410202383" y="651.8899411973016" type="line"/>
+      <point x="294.1745589797617" y="648.1100588026984" type="line"/>
+      <point x="286.1745589797617" y="588.1100588026984" type="line"/>
+    </contour>
+  </outline>
+</glyph>

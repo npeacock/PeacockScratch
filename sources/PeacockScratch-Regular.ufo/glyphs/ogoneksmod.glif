@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ogoneksmod" format="2">
+  <advance width="420"/>
+  <unicode hex="02DB"/>
+  <outline>
+    <contour>
+      <point x="225.81460200092246" y="-10.944524249654076" type="line"/>
+      <point x="265.714272400475" y="-98.4523787334125" type="line"/>
+      <point x="199.081976813399" y="-172.1358389248135" type="line"/>
+      <point x="180.918023186601" y="-157.8641610751865" type="line"/>
+      <point x="224.285727599525" y="-91.5476212665875" type="line"/>
+      <point x="204.18539799907754" y="-19.055475750345924" type="line"/>
+    </contour>
+  </outline>
+</glyph>

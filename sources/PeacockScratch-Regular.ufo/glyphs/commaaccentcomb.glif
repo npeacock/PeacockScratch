@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaaccentcomb" format="2">
+  <unicode hex="0326"/>
+  <outline>
+    <contour>
+      <point x="38.81711159601327" y="-37.460632888934306" type="line"/>
+      <point x="-4.162164589012981" y="-92.39527057362662" type="line"/>
+      <point x="65.80743352893028" y="-147.16262270060042" type="line"/>
+      <point x="-1.8329166772953762" y="-213.16708332270463" type="line"/>
+      <point x="-18.167083322704624" y="-196.83291667729537" type="line"/>
+      <point x="24.19256647106972" y="-152.83737729939958" type="line"/>
+      <point x="-45.83783541098702" y="-97.60472942637338" type="line"/>
+      <point x="21.18288840398673" y="-22.53936711106569" type="line"/>
+    </contour>
+  </outline>
+</glyph>

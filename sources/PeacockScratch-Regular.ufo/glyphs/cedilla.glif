@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cedilla" format="2">
+  <advance width="420"/>
+  <unicode hex="00B8"/>
+  <outline>
+    <contour>
+      <point x="248.81711159601326" y="-37.460632888934306" type="line"/>
+      <point x="205.83783541098703" y="-92.39527057362662" type="line"/>
+      <point x="275.8074335289303" y="-147.16262270060042" type="line"/>
+      <point x="208.16708332270463" y="-213.16708332270463" type="line"/>
+      <point x="191.83291667729537" y="-196.83291667729537" type="line"/>
+      <point x="234.1925664710697" y="-152.83737729939958" type="line"/>
+      <point x="164.16216458901297" y="-97.60472942637338" type="line"/>
+      <point x="231.18288840398674" y="-22.53936711106569" type="line"/>
+    </contour>
+  </outline>
+</glyph>

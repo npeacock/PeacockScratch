@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevemod" format="2">
+  <advance width="420"/>
+  <unicode hex="02D8"/>
+  <outline>
+    <contour>
+      <point x="134.49631981348566" y="656.57437525549" type="line"/>
+      <point x="179.68840746948177" y="603.6315528259265" type="line"/>
+      <point x="240.31159253051823" y="603.6315528259265" type="line"/>
+      <point x="285.5036801865144" y="656.57437525549" type="line"/>
+      <point x="304.4963198134856" y="643.42562474451" type="line"/>
+      <point x="259.6884074694818" y="566.3684471740735" type="line"/>
+      <point x="160.31159253051823" y="566.3684471740735" type="line"/>
+      <point x="115.50368018651436" y="643.42562474451" type="line"/>
+    </contour>
+  </outline>
+</glyph>
