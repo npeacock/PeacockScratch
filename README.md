@@ -7,4 +7,4 @@ lettering (December 2026). Version 1.0.
 
 Coverage: A-Z, a-z, 0-9, and ? ! { } ( ) ; : . , ' " - _ $ € £ ~ ` # © ® * % @ = / & + < > [ ] ^ ° \ | … • – —
 
-Personal/local use.
+Licensed under the SIL Open Font License 1.1 (see OFL.txt).
