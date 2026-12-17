@@ -5,6 +5,10 @@ Quick, direct and sharp, at home on a whiteboard or a post-it note.
 Neal Peacock's handwriting as a font, traced from brush-marker whiteboard
 lettering (December 2026). Version 1.1.
 
+![Peacock Scratch preview](documentation/preview.png)
+
+![Peacock Scratch specimen](documentation/specimen.png)
+
 Coverage: A-Z, a-z, 0-9, and ? ! { } ( ) ; : . , ' " - _ $ € £ ~ ` # © ® * % @ = / & + < > [ ] ^ ° \ | … • – —
 
 Licensed under the SIL Open Font License 1.1 (see OFL.txt).
