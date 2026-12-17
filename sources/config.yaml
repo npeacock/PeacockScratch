@@ -1,0 +1,7 @@
+sources:
+  - PeacockScratch-Regular.ufo
+familyName: Peacock Scratch
+buildVariable: false
+buildStatic: true
+buildWebfont: true
+autohintTTF: false
