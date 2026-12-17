@@ -2,8 +2,8 @@
 
 Quick, direct and sharp, at home on a whiteboard or a post-it note.
 
-A hand-drawn brush-marker display face by Neal Peacock, traced from
-whiteboard lettering (December 2026). Version 1.2.
+A hand-drawn brush-marker display face by Neal Peacock, inspired by a
+whiteboarding style lauded by tech teams (December 2026). Version 1.2.
 
 ![Peacock Scratch preview](documentation/preview.png)
 
